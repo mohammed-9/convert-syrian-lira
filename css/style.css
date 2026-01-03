@@ -1,0 +1,150 @@
+:root {
+  --bg-main: #1c1f26;
+  --gold: #c9a24d;
+  --olive: #6b7d3a;
+  --stone: #8d8a7f;
+  --text-light: #f2f2f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Cairo', sans-serif;
+  background: radial-gradient(circle at top, #2a2d36, var(--bg-main));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: var(--text-light);
+  padding: 10px;
+}
+
+.card {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  padding: 25px;
+  background: linear-gradient(145deg, #22252e, #1a1d24);
+  border: 1px solid var(--stone);
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+  text-align: center;
+}
+
+.lang-btn {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.lang-btn:hover {
+  background: var(--gold);
+  color: #000;
+}
+
+.eagle-logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.eagle-logo img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--gold);
+  filter: drop-shadow(0 8px 20px rgba(201,162,77,0.45));
+  transition: transform 0.3s ease;
+}
+
+.eagle-logo img:hover {
+  transform: scale(1.05);
+}
+
+h1 {
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.buttons-group {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.buttons-group button {
+  flex: 1;
+  padding: 10px 0;
+  border: none;
+  border-radius: 8px;
+  background: var(--olive);
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buttons-group button:hover {
+  background: #82964b;
+}
+
+#result {
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--gold);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+}
+#words {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #ddd;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+ #arabic-text {
+padding-top: 15px;
+} 
+footer{
+   color: var(--gold);
+}
+
+@media (max-width: 500px) {
+  h1 {
+    font-size: 20px;
+  }
+
+  .eagle-logo img {
+    width: 120px;
+    height: 120px;
+  }
+
+  #result {
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Syrian Lira Converter</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0d6efd">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="manifest" href="manifest.json">
+
+</head>
+<body>
+
+  <div class="card">
+
+    <button class="lang-btn" onclick="toggleLanguage()">EN</button>
+
+    <div class="eagle-logo">
+      <img src="images/eagle.png.png" alt="Syrian Eagle">
+    </div>
+
+    <h1 id="title">محول الليرة السورية</h1>
+
+    <div class="buttons-group">
+      <button onclick="setQuickValue(1000)">1000</button>
+      <button onclick="setQuickValue(5000)">5000</button>
+      <button onclick="setQuickValue(10000)">10000</button>
+    </div>
+
+    <input type="number" id="amount" placeholder="أدخل المبلغ">
+
+    <select id="conversionType">
+      <option value="oldToNew">من العملة القديمة الى العملة الجديدة </option>
+      <option value="newToOld">من العملة الجديدة الى العملة القديمة </option>
+    </select>
+
+    <div id="result"></div>
+    <div id="arabic-text"></div>
+      <footer> 
+    <div>
+      <h4>Developed by :  Eng: Mohammed Abd_Aljalil</h4>
+    </div>
+  </footer>
+  </div>
+
+
+  <script src="js/main.js"></script>
+  <script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./service-worker.js')
+      .then(() => console.log('Service Worker registered'))
+      .catch(err => console.log('Service Worker failed', err));
+  }
+</script>
+</body>
+</html>
